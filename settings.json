@@ -1,7 +1,7 @@
 {
     "workbench.sideBar.location": "right",
     "workbench.iconTheme": "material-icon-theme",
-    "window.menuBarVisibility": "toggle",
+    "window.menuBarVisibility": "compact",
     "workbench.browser.showInTitleBar": false,
     "chat.titleBar.openInAgentsWindow.enabled": false,
     "workbench.layoutControl.enabled": false,
@@ -21,11 +21,12 @@
     "explorer.confirmDragAndDrop": false,
     "explorer.confirmDelete": false,
     "explorer.decorations.badges": false,
-    "editor.lineHeight": 3,
+    "editor.lineHeight": 2,
+    "editor.fontSize": 15,
     "editor.lightbulb.enabled": "off",
     "files.insertFinalNewline": true,
     // "scm.diffDecorations": "none",
-    // "editor.lineNumbers": "relative",
+    "editor.lineNumbers": "relative",
     // "editor.showFoldingControls": "never",
     "editor.guides.indentation": false,
     "editor.renderWhitespace": "none",
@@ -46,5 +47,18 @@
     "workbench.colorCustomizations": {
     "editorLineNumber.foreground": "#8892b0", 
     "editorLineNumber.activeForeground": "#ffffff" 
+    },
+    "files.autoSave": "afterDelay",
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "git.autofetch": true,
+    "workbench.startupEditor": "none",
+    "workbench.activityBar.location": "hidden",
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
 }
