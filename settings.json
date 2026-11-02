@@ -1,64 +1,70 @@
 {
-    "workbench.sideBar.location": "right",
-    "workbench.iconTheme": "material-icon-theme",
-    "window.menuBarVisibility": "compact",
-    "workbench.browser.showInTitleBar": false,
-    "chat.titleBar.openInAgentsWindow.enabled": false,
-    "workbench.layoutControl.enabled": false,
-    "window.commandCenter": false,
-    "chat.titleBar.signIn.enabled": false,
-    "workbench.statusBar.visible": false,
+  "workbench.sideBar.location": "right",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.browser.showInTitleBar": false,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "window.commandCenter": false,
+  "chat.titleBar.signIn.enabled": false,
+  "workbench.statusBar.visible": false,
+  
+  
+  // i added
+  "workbench.editor.labelFormat": "short",
+  "material-icon-theme.hidesExplorerArrows": true,
+  "workbench.tree.enableStickyScroll": false,
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.tree.indent": 5,
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "explorer.decorations.badges": false,
+  "editor.lineHeight": 2,
+  "editor.fontSize": 15,
+  "editor.lightbulb.enabled": "off",
+  "files.insertFinalNewline": true,
+  // "scm.diffDecorations": "none",
+  "editor.lineNumbers": "relative",
+  // "editor.showFoldingControls": "never",
+  "editor.guides.indentation": false,
+  "editor.renderWhitespace": "none",
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.scrollbar.vertical": "hidden",
+  "editor.overviewRulerBorder": false,
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.tabCompletion": "on",
+  "emmet.triggerExpansionOnTab": true,
+  "workbench.editor.showTabs": "single",
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": false,
+  "scm.diffDecorations": "gutter",
+  "workbench.colorTheme": "Aura Dracula Spirit",
 
-
-    // i added 
-
-
-    "material-icon-theme.hidesExplorerArrows": true,
-    "workbench.tree.enableStickyScroll": false,
-    "workbench.tree.renderIndentGuides": "none",
-    "workbench.tree.indent": 5,
-    "explorer.compactFolders": false,
-    "explorer.confirmDragAndDrop": false,
-    "explorer.confirmDelete": false,
-    "explorer.decorations.badges": false,
-    "editor.lineHeight": 2,
-    "editor.fontSize": 15,
-    "editor.lightbulb.enabled": "off",
-    "files.insertFinalNewline": true,
-    // "scm.diffDecorations": "none",
-    "editor.lineNumbers": "relative",
-    // "editor.showFoldingControls": "never",
-    "editor.guides.indentation": false,
-    "editor.renderWhitespace": "none",
-    "editor.scrollbar.horizontal": "hidden",
-    "editor.scrollbar.vertical": "hidden",
-    "editor.overviewRulerBorder": false,
-    "editor.hideCursorInOverviewRuler": true,
-    "editor.tabCompletion": "on",
-    "emmet.triggerExpansionOnTab": true,
-    "workbench.editor.showTabs": "single",
-    "editor.minimap.enabled": false,
-    "breadcrumbs.enabled": false,
-    "scm.diffDecorations": "gutter",
-    "workbench.colorTheme": "Aura Dracula Spirit",
-
-    // ai added 
-
-    "workbench.colorCustomizations": {
-    "editorLineNumber.foreground": "#8892b0", 
-    "editorLineNumber.activeForeground": "#ffffff" 
-    },
-    "files.autoSave": "afterDelay",
-    "[javascript]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
-    },
-    "[json]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
-    },
-    "git.autofetch": true,
-    "workbench.startupEditor": "none",
-    "workbench.activityBar.location": "hidden",
-    "[javascriptreact]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
-    },
+  // ai added
+  "workbench.colorCustomizations": {
+    "editorLineNumber.foreground": "#8892b0",
+    "editorLineNumber.activeForeground": "#ffffff",
+  },
+  "files.autoSave": "afterDelay",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "git.autofetch": true,
+  "workbench.startupEditor": "none",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "window.menuBarVisibility": "compact",
+  "workbench.layoutControl.enabled": false,
+  "workbench.editor.enablePreview": false,
+  "editor.renderControlCharacters": false,
+  "workbench.activityBar.location": "hidden",
+  "multiDiffEditor.experimental.variant": "cards",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorBlinking": "expand",
 }
