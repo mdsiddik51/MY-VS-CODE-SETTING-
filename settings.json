@@ -6,8 +6,7 @@
   "window.commandCenter": false,
   "chat.titleBar.signIn.enabled": false,
   "workbench.statusBar.visible": false,
-  
-  
+
   // i added
   "workbench.editor.labelFormat": "short",
   "material-icon-theme.hidesExplorerArrows": true,
@@ -19,7 +18,7 @@
   "explorer.confirmDelete": false,
   "explorer.decorations.badges": false,
   "editor.lineHeight": 2,
-  "editor.fontSize": 15,
+  "editor.fontSize": 16,
   "editor.lightbulb.enabled": "off",
   "files.insertFinalNewline": true,
   // "scm.diffDecorations": "none",
@@ -63,8 +62,20 @@
   "workbench.layoutControl.enabled": false,
   "workbench.editor.enablePreview": false,
   "editor.renderControlCharacters": false,
-  "workbench.activityBar.location": "hidden",
   "multiDiffEditor.experimental.variant": "cards",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.cursorBlinking": "expand",
+  "workbench.panel.showLabels": false,
+  "terminal.integrated.fontFamily": "monospace",
+  "workbench.activityBar.location": "hidden",
+
+  // i added
+
+  "editor.fontFamily": "'Cascadia Code', Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "window.title": " ",
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "chat.agentsControl.enabled": "hidden",
 }
