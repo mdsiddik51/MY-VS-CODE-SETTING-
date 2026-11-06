@@ -17,13 +17,13 @@
   "explorer.confirmDragAndDrop": false,
   "explorer.confirmDelete": false,
   "explorer.decorations.badges": false,
-  "editor.lineHeight": 2,
+  "editor.lineHeight": 2.5,
   "editor.fontSize": 16,
   "editor.lightbulb.enabled": "off",
   "files.insertFinalNewline": true,
   // "scm.diffDecorations": "none",
   "editor.lineNumbers": "relative",
-  // "editor.showFoldingControls": "never",
+  "editor.showFoldingControls": "never",
   "editor.guides.indentation": false,
   "editor.renderWhitespace": "none",
   "editor.scrollbar.horizontal": "hidden",
@@ -43,7 +43,7 @@
     "editorLineNumber.foreground": "#8892b0",
     "editorLineNumber.activeForeground": "#ffffff",
   },
-  "files.autoSave": "afterDelay",
+  "files.autoSave": "onFocusChange",
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
@@ -58,14 +58,12 @@
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
-  "window.menuBarVisibility": "compact",
   "workbench.layoutControl.enabled": false,
   "workbench.editor.enablePreview": false,
   "editor.renderControlCharacters": false,
   "multiDiffEditor.experimental.variant": "cards",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.cursorBlinking": "expand",
-  "workbench.panel.showLabels": false,
   "terminal.integrated.fontFamily": "monospace",
   "workbench.activityBar.location": "hidden",
 
@@ -75,7 +73,12 @@
   "editor.fontLigatures": true,
   "window.title": " ",
   "[typescript]": {
-    "editor.defaultFormatter": "vscode.typescript-language-features"
+    "editor.defaultFormatter": "vscode.typescript-language-features",
   },
   "chat.agentsControl.enabled": "hidden",
+  "liveServer.settings.donotVerifyTags": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "window.menuBarVisibility": "compact",
+  "workbench.panel.showLabels": false,
+  "editor.cursorSurroundingLinesStyle": "all",
 }
