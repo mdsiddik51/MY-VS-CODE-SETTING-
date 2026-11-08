@@ -18,17 +18,16 @@
   "explorer.confirmDelete": false,
   "explorer.decorations.badges": false,
   "editor.lineHeight": 2.5,
-  "editor.fontSize": 16,
+  "editor.fontSize": 15,
   "editor.lightbulb.enabled": "off",
   "files.insertFinalNewline": true,
   // "scm.diffDecorations": "none",
-  "editor.lineNumbers": "relative",
+  "editor.lineNumbers": "on",
   "editor.showFoldingControls": "never",
   "editor.guides.indentation": false,
   "editor.renderWhitespace": "none",
   "editor.scrollbar.horizontal": "hidden",
   "editor.scrollbar.vertical": "hidden",
-  "editor.overviewRulerBorder": false,
   "editor.hideCursorInOverviewRuler": true,
   "editor.tabCompletion": "on",
   "emmet.triggerExpansionOnTab": true,
@@ -40,10 +39,11 @@
 
   // ai added
   "workbench.colorCustomizations": {
-    "editorLineNumber.foreground": "#8892b0",
-    "editorLineNumber.activeForeground": "#ffffff",
+    "editorLineNumber.foreground": "#292131ae", //292a2d
+    "editorLineNumber.activeForeground": "#e890ff", //ffffff
+    "editor.lineHighlightBackground": "#00000000",
   },
-  "files.autoSave": "onFocusChange",
+  "files.autoSave": "afterDelay",
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
@@ -61,7 +61,6 @@
   "workbench.layoutControl.enabled": false,
   "workbench.editor.enablePreview": false,
   "editor.renderControlCharacters": false,
-  "multiDiffEditor.experimental.variant": "cards",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.cursorBlinking": "expand",
   "terminal.integrated.fontFamily": "monospace",
@@ -75,10 +74,16 @@
   "[typescript]": {
     "editor.defaultFormatter": "vscode.typescript-language-features",
   },
-  "chat.agentsControl.enabled": "hidden",
   "liveServer.settings.donotVerifyTags": true,
   "liveServer.settings.donotShowInfoMsg": true,
   "window.menuBarVisibility": "compact",
   "workbench.panel.showLabels": false,
   "editor.cursorSurroundingLinesStyle": "all",
+  "window.controlsStyle": "hidden",
+  "editor.glyphMargin": false,
+  "window.border": "#d9aaff",
+  "workbench.editor.editorActionsLocation": "hidden",
+  "editor.cursorSurroundingLines": 1,
+  "editor.cursorWidth": 1,
+  "editor.overviewRulerBorder": false,
 }
