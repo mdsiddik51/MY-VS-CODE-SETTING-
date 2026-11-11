@@ -8,7 +8,7 @@
   "workbench.statusBar.visible": false,
 
   // i added
-  "workbench.editor.labelFormat": "short",
+  "workbench.editor.labelFormat": "medium",
   "material-icon-theme.hidesExplorerArrows": true,
   "workbench.tree.enableStickyScroll": false,
   "workbench.tree.renderIndentGuides": "none",
@@ -23,6 +23,7 @@
   "files.insertFinalNewline": true,
   // "scm.diffDecorations": "none",
   "editor.lineNumbers": "on",
+  // "editor.tabSize": 1,
   "editor.showFoldingControls": "never",
   "editor.guides.indentation": false,
   "editor.renderWhitespace": "none",
@@ -35,13 +36,35 @@
   "editor.minimap.enabled": false,
   "breadcrumbs.enabled": false,
   "scm.diffDecorations": "gutter",
-  "workbench.colorTheme": "Aura Dracula Spirit",
+  "workbench.colorTheme": "Aura Dracula Spirit (Soft)",
 
   // ai added
   "workbench.colorCustomizations": {
-    "editorLineNumber.foreground": "#292131ae", //292a2d
-    "editorLineNumber.activeForeground": "#e890ff", //ffffff
+    "editorLineNumber.foreground": "#473f4eae", //292a2d
+    "editorLineNumber.activeForeground": "#e8daeb", //ffffff e8daeb
     "editor.lineHighlightBackground": "#00000000",
+    "editorCursor.foreground": "#e8daeb",
+    "terminalCursor.foreground": "#e8daeb",
+    "[Aura Dracula Spirit (Soft)]": {
+      "editorSuggestWidget.background": "#3A334B",
+      "sideBar.background": "#191521",
+      "titleBar.inactiveForeground": "#191521",
+    },
+    "toolbar.hoverBackground": "#f59f0b00",
+    "toolbar.hoverOutline": "#f59f0b00",
+    "icon.foreground": "#f52e0b00",
+    "titleBar.activeForeground": "#f59f0b00",
+    
+    // vs code border
+    "surface.border": "#a955f700", // file bar border
+    "editor.border": "#a955f700", // tab bar top border
+    "contrastBorder": "#a955f700", // tab bar bottom border #A855F7
+
+    // for terminal
+    "terminalOverviewRuler.border": "#450be400",
+
+    // vs code logo
+
   },
   "files.autoSave": "afterDelay",
   "[javascript]": {
@@ -81,9 +104,11 @@
   "editor.cursorSurroundingLinesStyle": "all",
   "window.controlsStyle": "hidden",
   "editor.glyphMargin": false,
-  "window.border": "#d9aaff",
+  "window.border": "#A855F7",
   "workbench.editor.editorActionsLocation": "hidden",
   "editor.cursorSurroundingLines": 1,
   "editor.cursorWidth": 1,
   "editor.overviewRulerBorder": false,
+  "update.mode": "default",
+  "extensions.autoUpdate": "on",
 }
