@@ -6,7 +6,6 @@
   "window.commandCenter": false,
   "chat.titleBar.signIn.enabled": false,
   "workbench.statusBar.visible": false,
-
   // i added
   "workbench.editor.labelFormat": "medium",
   "material-icon-theme.hidesExplorerArrows": true,
@@ -54,7 +53,7 @@
     "toolbar.hoverOutline": "#f59f0b00",
     "icon.foreground": "#f52e0b00",
     "titleBar.activeForeground": "#f59f0b00",
-    
+
     // vs code border
     "surface.border": "#a955f700", // file bar border
     "editor.border": "#a955f700", // tab bar top border
@@ -63,9 +62,10 @@
     // for terminal
     "terminalOverviewRuler.border": "#450be400",
 
-    // vs code logo
 
+    // vs code logo
   },
+
   "files.autoSave": "afterDelay",
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
@@ -111,4 +111,27 @@
   "editor.overviewRulerBorder": false,
   "update.mode": "default",
   "extensions.autoUpdate": "on",
+  "workbench.tips.enabled": false,
 }
+
+
+// keyboard setting short cat 
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "ctrl+alt+c",
+        "command": "-workbench.action.browser.addElementCommentToChat",
+        "when": "browserHasUrl && chatIsEnabled && !browserHasError && activeEditor == 'workbench.editor.browser'"
+    },
+    
+   {
+        "key": "alt+w",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "workbench.action.files.saveAll",
+                "workbench.action.closeFolder"
+            ]
+        }
+    }
+]
